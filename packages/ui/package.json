@@ -1,0 +1,24 @@
+{
+  "name": "@morpheus/ui",
+  "version": "1.0.0",
+  "description": "Shared UI components for Morpheus Boilerplate",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^1.14.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.15",
+    "typescript": "^5.0.2"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  }
+}
